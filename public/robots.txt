@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gws-dental.vercel.app/sitemap.xml
