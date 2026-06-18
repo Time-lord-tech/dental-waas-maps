@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gws-dental.vercel.app/sitemap.xml
+Sitemap: https://dental-waas-maps.vercel.app/sitemap.xml
